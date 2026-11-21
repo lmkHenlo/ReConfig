@@ -46,7 +46,7 @@ lmkHenlo, <ps.meiisbei@gmail.com>
 
 ## Contributing
 
-Bug reports and questions by email to <ps.meiisbei@gmail.com>, with `BepInEx/LogOutput.log` attached. Source: https://github.com/lmkHenlo/ReConfig
+Bug reports and questions by email to <ps.meiisbei@gmail.com>, with `BepInEx/LogOutput.log` attached. Source code and releases: [github.com/lmkHenlo/ReConfig](https://github.com/lmkHenlo/ReConfig).
 
 ## License
 
