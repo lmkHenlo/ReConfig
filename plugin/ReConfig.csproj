@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    For editors and `dotnet build`; build.ps1 does the same build without the .NET SDK.
+
+    ReConfig is compiled against the oldest libraries it supports (the .NET 3.5 reference assemblies and Unity 2018.4's
+    reference modules, both from NuGet; see nuget.config), so the one DLL runs in every BepInEx 5 (Mono) game from
+    Unity 2017.4 on, on the .NET 3.5 and .NET 4.x runtimes. Only BepInEx's core comes from your install:
+
+      dotnet build -c Release -p:BepInExDir="%APPDATA%\r2modmanPlus-local\SuperBattleGolf\profiles\Default\BepInEx"
+  -->
+  <PropertyGroup>
+    <TargetFramework>net35</TargetFramework>
+    <AssemblyName>ReConfig</AssemblyName>
+    <RootNamespace>ReConfig</RootNamespace>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <Version>0.1.0</Version>
+    <Authors>lmkHenlo</Authors>
+    <Company>lmkHenlo</Company>
+    <Copyright>Copyright (c) 2026 lmkHenlo</Copyright>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DebugType>embedded</DebugType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>..\build\plugins\</OutputPath>
+    <NoWarn>$(NoWarn);CS1701</NoWarn>
+
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Super Battle Golf</GameDir>
+    <!-- r2modman users: point this at your profile folder that contains core\BepInEx.dll -->
+    <BepInExDir Condition="'$(BepInExDir)' == ''">$(GameDir)\BepInEx</BepInExDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net35" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="UnityEngine.Modules" Version="2018.4.36" IncludeAssets="compile" PrivateAssets="all" />
+
+    <Reference Include="BepInEx">
+      <HintPath>$(BepInExDir)\core\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(BepInExDir)\core\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <!-- The overlay's fonts, read from the DLL at start-up. -->
+    <EmbeddedResource Include="res\ProggyClean.ttf" LogicalName="ReConfig.ProggyClean.ttf" />
+    <EmbeddedResource Include="res\forkawesome-webfont.ttf" LogicalName="ReConfig.forkawesome-webfont.ttf" />
+  </ItemGroup>
+
+  <Target Name="CheckPaths" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(BepInExDir)\core\BepInEx.dll')"
+           Text="BepInEx not found in '$(BepInExDir)'. Set BepInExDir to a folder containing core\BepInEx.dll (e.g. your r2modman profile's BepInEx folder)." />
+  </Target>
+
+</Project>

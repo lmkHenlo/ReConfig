@@ -1,0 +1,7 @@
+# Build output
+build/
+bin/
+obj/
+
+# Test harness output
+tests/Harness/out/

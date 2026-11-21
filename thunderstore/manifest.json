@@ -1,0 +1,10 @@
+{
+  "name": "ReConfig",
+  "author": "lmkHenlo",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/lmkHenlo/ReConfig",
+  "description": "Universal in-game config editor for BepInEx 5, styled like ReShade's overlay. Edit any mod's settings while you play with sliders, checkboxes, lists and key boxes; changes save straight to the mod's .cfg file and reach loaded mods at once.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
