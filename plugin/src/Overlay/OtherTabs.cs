@@ -321,7 +321,7 @@ namespace ReConfig.Overlay
                 g.Spacing();
                 g.TextWrapped("ReConfig is not affiliated with or endorsed by ReShade or its author. It contains no ReShade code, shaders or executables: the overlay is drawn by its own code, following ReShade's and Dear ImGui's look.");
                 g.Spacing();
-                g.TextWrapped("Copyright (c) 2026 lmkHenlo. MIT License.");
+                g.TextWrapped("Copyright 2026 lmkHenlo. MIT No Attribution (MIT-0) License.");
                 g.Spacing();
             }
             if (g.CollapsingHeader("ProggyClean"))

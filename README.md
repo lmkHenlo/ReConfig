@@ -1,6 +1,6 @@
 # ReConfig
 
-[![license](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+[![license](https://img.shields.io/badge/license-MIT--0-blue.svg?style=flat-square)](LICENSE)
 [![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
 A universal in-game config editor for BepInEx 5 Unity games, laid out and styled like ReShade's overlay, in red. Made for Super Battle Golf, built to work in any BepInEx 5 game. Client-side: only you need it.
@@ -249,4 +249,4 @@ If you edit this README, please follow the [standard-readme](https://github.com/
 
 ## License
 
-[MIT](LICENSE) © 2026 lmkHenlo. The fonts and the design references have their own licences; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+[MIT-0](LICENSE) © 2026 lmkHenlo. The fonts and the design references have their own licences; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

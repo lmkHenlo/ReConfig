@@ -1,6 +1,6 @@
 # ReConfig
 
-![license](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)
+[![license](https://img.shields.io/badge/license-MIT--0-blue.svg?style=flat-square)](https://github.com/lmkHenlo/ReConfig/blob/main/LICENSE)
 
 A universal in-game config editor for BepInEx 5 Unity games, laid out and styled like ReShade's overlay, in red. Client-side: only you need it.
 
@@ -50,4 +50,4 @@ Bug reports and questions by email to <ps.meiisbei@gmail.com>, with `BepInEx/Log
 
 ## License
 
-MIT © 2026 lmkHenlo. ProggyClean (MIT) and Fork Awesome (SIL OFL 1.1) are included; see `THIRD-PARTY-NOTICES.md`.
+MIT-0 © 2026 lmkHenlo. ProggyClean (MIT) and Fork Awesome (SIL OFL 1.1) are included; see `THIRD-PARTY-NOTICES.md`.

@@ -1,6 +1,6 @@
 # Third-party notices
 
-ReConfig's own code is MIT-licensed (see [LICENSE](LICENSE)). It ships two fonts made by others, embedded unmodified in `ReConfig.dll`, and its look and widget behaviour follow two projects whose code it doesn't contain but whose design values (colours, sizes, shapes) it reproduces.
+ReConfig's own code is MIT-0-licensed (see [LICENSE](LICENSE)). It ships two fonts made by others, embedded unmodified in `ReConfig.dll`, and its look and widget behaviour follow two projects whose code it doesn't contain but whose design values (colours, sizes, shapes) it reproduces.
 
 | Component | Used for | Licence |
 |---|---|---|
